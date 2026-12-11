@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0f1722;
+  --color-mat: #e8eaee;
+  --color-paper: #ffffff;
+  --color-live: #d41f2e;
+  --color-steel: #5b6675;
+  --color-line: #c9ced6;
+  --font-display: var(--font-russo), sans-serif;
+  --font-sans: var(--font-onest), system-ui, sans-serif;
+}
+
+body { background: var(--color-mat); color: var(--color-ink); font-family: var(--font-sans); }
+
+@keyframes pulse-live { 50% { opacity: .35; } }
+.pulse-live { animation: pulse-live 1.4s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .pulse-live { animation: none; } }
